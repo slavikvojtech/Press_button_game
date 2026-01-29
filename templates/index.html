@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click button App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            height: 100vh;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            margin: 0;
+        }
+
+        .big-red {
+            width: 320px;
+            height: 320px;
+
+            background-color: red;
+            color: white;
+            font-size: 50px;
+            font-weight: bold;
+
+            border: none;
+            border-radius: 50%;
+
+            cursor: pointer;
+        }
+
+
+        .big-red:hover {
+            background-color: darkred;
+        }
+
+        .counter {
+            margin-bottom: 24px;
+            font-size: 22px;
+            text-align: center;
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+    <h1>Welcome to Click button</h1>
+
+    <form method="post" action="/click">
+        <button class="big-red" type="submit">Click me!</button>
+    </form>
+
+    <p class="counter">Total count: <strong>{{ count }}</strong></p>
+
+
+
+</body>
+
+</html>
