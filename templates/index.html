@@ -53,9 +53,11 @@
 <body>
     <h1>Welcome to Click button</h1>
 
-    <form method="post" action="/click">
-        <button class="big-red" type="submit">Click me!</button>
+    <form method="post" action="/set-name">
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <button type="submit">Start</button>
     </form>
+
 
     <p class="counter">Total count: <strong>{{ count }}</strong></p>
 
